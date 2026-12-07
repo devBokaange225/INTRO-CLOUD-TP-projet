@@ -12,15 +12,15 @@
 
 ##  Partie 1 
 
-**Question 1. Quels sont les noms des trois conteneurs ? D'où vient le préfixe `tp3` ?**
+**Question 1.  Quels sont les noms des trois conteneurs ? D'où vient le préfixe `tp3` ?**
 
 Les conteneurs sont `tp3-api-1`, `tp3-db-1` et `tp3-minio-1`. Docker Compose construit généralement le nom à partir du nom du projet, du service et d'un numéro d'instance. Le préfixe `tp3` correspond au nom du projet Compose, déduit du dossier ou fixé explicitement.
 
-**Q2. Quelles adresses IP ont les trois services sur `tp3_default` ? À quelle adresse `db` se résout-il depuis l'API ?**
+**Question2.  Quelles adresses IP ont les trois services sur `tp3_default` ? À quelle adresse `db` se résout-il depuis l'API ?**
 
 Chaque conteneur reçoit une adresse IP privée propre au réseau Docker. Les adresses numériques exactes ne sont pas présentes dans les sorties conservées ; elles ne sont donc pas inventées ici. Depuis l'API, le nom `db` est résolu par le DNS intégré de Docker vers l'adresse IP du conteneur PostgreSQL. L'application doit utiliser `db:5432` plutôt qu'une adresse IP susceptible de changer.
 
-**Q3. Le port 5432 est-il joignable depuis la VM ? Pourquoi ? Est-ce un bon choix de sécurité ?**
+**Question 3.  Le port 5432 est-il joignable depuis la VM ? Pourquoi ? Est-ce un bon choix de sécurité ?**
 
 Le port 5432 n'est pas publié sur l'hôte dans la configuration cible. Il reste accessible aux services du réseau Docker autorisés, notamment à l'API, mais pas directement via un port publié sur la VM. C'est un meilleur choix de sécurité : la base n'est pas exposée inutilement à l'extérieur. Cela reprend le principe des sous-réseaux privés dans le cloud, où les bases de données restent dans un réseau privé et ne sont accessibles que depuis les composants applicatifs autorisés.
 
@@ -31,7 +31,7 @@ Le `healthcheck` vérifie que PostgreSQL est réellement prêt à accepter des c
 
 ##  Partie 2 — Vérifier la persistance
 
-**Q1. Que se passe-t-il avec `down` puis `down -v` ?**
+**Question 1.  Que se passe-t-il avec `down` puis `down -v` ?**
 
 | Élément | `docker compose down` | `docker compose down -v` |
 |---|---|---|
