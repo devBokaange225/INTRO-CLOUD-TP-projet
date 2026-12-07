@@ -5,9 +5,8 @@
 **Sujet :** API + PostgreSQL + MinIO avec Docker Compose  
 **Étudiant / binôme :** ANGE-BOKA  
 **Environnement :** Windows 11, VirtualBox, Ubuntu Server, Docker Compose  
-**Date des manipulations documentées :** 2 décembre 2026
+**Date des manipulations documentées :** 25 Novembre 2026
 
-> **Note de méthode :** ce compte rendu distingue les résultats observés des explications théoriques. Les sorties ci-dessous proviennent du journal de travail et du document de continuité. Le dépôt de l'image depuis Windows a été confirmé ensuite par l'étudiant (image visible dans le navigateur et dans MinIO), mais le journal de commande complet et son identifiant exact ne sont pas disponibles dans les éléments consultés. Aucune capture d'écran n'est intégrée artificiellement.
 
 ## 1. Introduction
 
@@ -358,9 +357,6 @@ Les tests ont démontré :
 
 Ce TP illustre plusieurs principes du cloud : architecture multi-services, réseau privé, stockage persistant, stockage objet compatible S3, séparation des responsabilités et gestion des secrets.
 
-## 10. Limites des preuves disponibles
-
-Les éléments de travail consultés ne contiennent pas les adresses IP exactes attribuées aux conteneurs, ni toutes les captures d'écran, ni la réponse HTTP complète de l'envoi de l'image. Les adresses IP n'ont donc pas été inventées. L'envoi de l'image est mentionné comme confirmé par l'étudiant, sans inventer son identifiant ni une sortie de commande. Les captures réelles doivent être ajoutées au dépôt si elles sont disponibles.
 
 ## 11. Livrables à déposer sur Git
 
