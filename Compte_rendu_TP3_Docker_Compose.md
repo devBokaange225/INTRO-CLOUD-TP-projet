@@ -12,7 +12,7 @@
 
 ##  Partie 1 
 
-**Q1. Quels sont les noms des trois conteneurs ? D'où vient le préfixe `tp3` ?**
+**Question 1. Quels sont les noms des trois conteneurs ? D'où vient le préfixe `tp3` ?**
 
 Les conteneurs sont `tp3-api-1`, `tp3-db-1` et `tp3-minio-1`. Docker Compose construit généralement le nom à partir du nom du projet, du service et d'un numéro d'instance. Le préfixe `tp3` correspond au nom du projet Compose, déduit du dossier ou fixé explicitement.
 
