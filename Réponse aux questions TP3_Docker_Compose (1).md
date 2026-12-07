@@ -10,7 +10,7 @@
 
 ###  REPONSE AUX QUESTIONS 
 
-##  Partie 1 
+##  Partie 1 — Décrire et lancer l'application 
 
 **Question 1.  Quels sont les noms des trois conteneurs ? D'où vient le préfixe `tp3` ?**
 
@@ -40,7 +40,7 @@ Le `healthcheck` vérifie que PostgreSQL est réellement prêt à accepter des c
 | Volumes nommés | Conservés | Supprimés |
 | Ligne `bonjour TP3` | Conservée après redémarrage | Perdue après suppression du volume |
 
-**Q2. Où se trouvent les données PostgreSQL ? Quel est l'équivalent cloud ?**
+**Question 2. Où se trouvent les données PostgreSQL ? Quel est l'équivalent cloud ?**
 
 Les données sont conservées dans le volume Docker monté dans le répertoire de données de PostgreSQL. Sur la VM, le point de montage observé était `/var/lib/docker/volumes/tp3_db-data/_data`. Dans le cloud, l'équivalent conceptuel est un volume de stockage bloc persistant attaché à une instance ou à un service de calcul.
 
